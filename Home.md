@@ -9,7 +9,9 @@
 
 
 
-_**La información de esta wiki es de referencia y ha sido generada como ejemplo metodológico, y es susceptible de ser modificada y acomodada según el gusto del lector.**_
+_**El desarrollo de este proyecto se basa en un sistema gestor para gimnasios en este caso FitLife.
+
+El software tiene tres roles (Administrador, Entrenador y Cliente).**_
 
 _**Cordialmente**_
 
