@@ -10,7 +10,6 @@
 
 
 _**El desarrollo de este proyecto se basa en un sistema gestor para gimnasios en este caso FitLife.
-
 El software tiene tres roles (Administrador, Entrenador y Cliente).**_
 
 _**Cordialmente**_
