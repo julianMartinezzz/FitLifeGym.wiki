@@ -1,11 +1,10 @@
-### Proyecto de referencia Al_Bum_ES 
+### ProyectoFitLifeGym
 ---
 
 | Integrantes| Correo | Rol |
 |------|-----|----|
-| Lorenzo Antonio Salas | lasalas@ucentral.edu.co | Desarrollador |
-| Elsa Patero | elsapatero@ucentral.edu.co | Desarrollador |
-| Vinni |vinni9@gmail.com | Asesor |
+| Julian David Martinez Martinez | jmartinezm22@ucentral.edu.co | Desarrollador |
+
 
 
 
