@@ -14,4 +14,3 @@ El software tiene tres roles (Administrador, Entrenador y Cliente).**_
 
 _**Cordialmente**_
 
-_**Vinni**_
